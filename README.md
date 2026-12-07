@@ -1,7 +1,5 @@
-# SecureDev_Agent
-ai-agent hermes cybersecurity secure-coding code-review vulnerability-analysis python devsecops
-
 # SecureDev Agent
+ai-agent hermes cybersecurity secure-coding code-review vulnerability-analysis python devsecops
 
 Uma especialização do DIO Agent para apoiar estudos de programação segura (AppSec). O agente ajuda a entender código, identificar vulnerabilidades, avaliar riscos e propor correções com validação.
 
